@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Databricks
+.databricks/
+
+# Data files
+*.csv
+*.json
+*.parquet
+*.db
+
+# Checkpoints
+checkpoints/
+_schema/
+
+# Secrets
+.env
+*.token
